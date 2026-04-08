@@ -1,0 +1,25 @@
+﻿Analyzing stadiumflow...                                        
+
+warning - Unused import: '../../shared/models/venue_model.dart' - lib\core\services\gemini_service.dart:7:8 - unused_import
+  error - The named parameter 'systemInstruction' isn't defined - lib\core\services\gemini_service.dart:19:7 - undefined_named_parameter
+  error - The method 'system' isn't defined for the type 'Content' - lib\core\services\gemini_service.dart:19:34 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\assistant\screens\assistant_screen.dart:141:33 - deprecated_member_use
+warning - Unused import: 'package:cloud_firestore/cloud_firestore.dart' - lib\shared\models\assistant_models.dart:1:8 - unused_import
+
+flutter : 5 issues found. 
+(ran in 3.3s)
+At line:1 char:1
++ flutter analyze 2>&1 | 
+Out-File -FilePath 
+analyze_out.txt -Encoding 
+u ...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (5  
+   issues found. (ran i   
+ n 3.3s):String) [], R    
+emoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 

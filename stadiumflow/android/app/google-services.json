@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "999955482975",
+    "project_id": "stadium-flow",
+    "storage_bucket": "stadium-flow.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999955482975:android:37ac2dface8972b8688eea",
+        "android_client_info": {
+          "package_name": "stadiumflow.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "999955482975-k7ig06jql9fmmumgq1dedba424srvhcd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_G2iyTplJjat2uwgiDztz2jEIrAS8xVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "999955482975-k7ig06jql9fmmumgq1dedba424srvhcd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
